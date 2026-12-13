@@ -20,7 +20,7 @@ npx skills add surendranb/google-analytics-skills
 
 | Harness | Command |
 | :--- | :--- |
-| Claude Code plugin | `/plugin marketplace add surendranb/google-analytics-skills` then `/plugin install google-analytics-skills@google-analytics-skills` |
+| Claude Code plugin | `/plugin marketplace add surendranb/google-analytics-skills` then `/plugin install ga4-skills@ga4-skills` |
 | Codex ≥ 0.147 / Kiro | `git clone https://github.com/surendranb/google-analytics-skills.git` — `plugin.json` is auto-discovered |
 | npm | `npm install google-analytics-skills` |
 | Python | `uv add google-analytics-skills` or `pip install google-analytics-skills` |

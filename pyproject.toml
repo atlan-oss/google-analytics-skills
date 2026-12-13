@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "google-analytics-skills"
-version = "0.1.4"
+version = "0.1.5"
 description = "10 Google Analytics 4 skills for AI agents as portable SKILL.md files — accurate anomaly triage, period comparisons, attribution, AI referrals, and experiment analysis."
 readme = "README.md"
 license = { text = "MIT" }

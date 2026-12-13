@@ -1,16 +1,16 @@
 {
-  "name": "google-analytics-skills",
+  "name": "ga4-skills",
   "owner": {
     "name": "Surendran B",
     "url": "https://github.com/surendranb"
   },
   "metadata": {
     "description": "10 Google Analytics 4 skills for AI agents: accurate anomaly triage, matched period comparisons, UTM attribution, AI referrals, bot filtering, ecommerce, and experiment impact.",
-    "version": "0.1.4"
+    "version": "0.1.5"
   },
   "plugins": [
     {
-      "name": "google-analytics-skills",
+      "name": "ga4-skills",
       "source": "./",
       "description": "10 Google Analytics 4 skills for AI agents: accurate anomaly triage, matched period comparisons, UTM attribution, AI referrals, bot filtering, ecommerce, and experiment impact.",
       "strict": false
