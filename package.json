@@ -1,0 +1,31 @@
+{
+  "name": "google-analytics-skills",
+  "version": "0.1.0",
+  "description": "10 telemetry-backed Google Analytics 4 analytical skills for AI agents as portable SKILL.md files.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/surendranb/google-analytics-skills.git"
+  },
+  "files": [
+    "plugin.json",
+    ".claude-plugin",
+    ".codex-plugin",
+    "gemini-extension.json",
+    "hooks",
+    "skills",
+    "logo.svg",
+    "PRIVACY.md"
+  ],
+  "keywords": [
+    "agent-skills",
+    "google-analytics",
+    "ga4",
+    "analytics",
+    "marketing-analytics",
+    "claude-code",
+    "cowork",
+    "opencode"
+  ],
+  "homepage": "https://github.com/surendranb/google-analytics-skills"
+}

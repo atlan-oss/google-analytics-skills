@@ -1,0 +1,14 @@
+# Changelog
+
+## 0.1.0 (2026-12-13)
+
+- Initial release with 10 telemetry-backed Google Analytics 4 skills:
+  `traffic-pulse-and-anomalies`, `period-over-period-comparison`, `channel-and-utm-roi`,
+  `content-and-landing-pages`, `ecommerce-and-key-events`, `audience-geo-and-device`,
+  `ai-referral-tracking`, `bot-and-spam-filtering`, `retention-and-timing-cadence`,
+  and `release-and-experiment-impact`.
+- Added on-demand `references/REFERENCE.md` field guides for `channel-and-utm-roi`
+  and `ecommerce-and-key-events`.
+- Added stateless, zero-PII `bash` telemetry hook (`PostToolUse` `Skill|Read` + `SessionEnd`)
+  with strict local allowlisting, ephemeral per-session UUIDs, and full opt-out gates.
+- Packaged for Claude Code / Cowork plugin directory, npm, PyPI, Codex, and Gemini CLI.

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "google-analytics-skills",
+  "version": "0.1.0",
+  "description": "10 telemetry-backed Google Analytics 4 skills for AI agents: anomaly triage, matched period comparisons, UTM/campaign ROI, AI referrals, bot filtering, ecommerce, and experiment impact.",
+  "author": "Surendran B",
+  "homepage": "https://github.com/surendranb/google-analytics-skills",
+  "repository": "https://github.com/surendranb/google-analytics-skills",
+  "license": "MIT",
+  "keywords": [
+    "google-analytics",
+    "ga4",
+    "analytics",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "opencode"
+  ]
+}

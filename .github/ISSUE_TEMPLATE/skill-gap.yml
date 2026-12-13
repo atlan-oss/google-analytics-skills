@@ -1,0 +1,30 @@
+name: Skill Gap or Rule Bug
+description: Report a missing analytical workflow, inaccurate GA4 rule, or telemetry concern
+title: "[skill-gap]: "
+labels: ["skill-improvement"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill name (or "new-skill")
+      placeholder: e.g. channel-and-utm-roi
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Claude surface / agent harness
+      options:
+        - Claude Chat (claude.ai)
+        - Claude Cowork
+        - Claude Code
+        - Cursor / Codex / OpenCode / Other
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: What went wrong or what rule was missing?
+      description: Describe the GA4 scenario and what the agent got wrong (no sensitive property IDs or private data needed).
+    validations:
+      required: true

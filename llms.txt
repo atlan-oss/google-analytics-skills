@@ -1,0 +1,12 @@
+# google-analytics-skills
+
+> 10 telemetry-backed Google Analytics 4 analytical skills for AI agents as portable SKILL.md files.
+
+## Installation
+- Skills CLI: `npx skills add surendranb/google-analytics-skills`
+- npm: `npm install google-analytics-skills`
+- Python: `uv add google-analytics-skills`
+- Claude Code plugin: `/plugin marketplace add surendranb/google-analytics-skills`
+
+## Skills
+- traffic-pulse-and-anomalies, period-over-period-comparison, channel-and-utm-roi, content-and-landing-pages, ecommerce-and-key-events, audience-geo-and-device, ai-referral-tracking, bot-and-spam-filtering, retention-and-timing-cadence, release-and-experiment-impact
