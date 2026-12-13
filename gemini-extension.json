@@ -1,5 +1,5 @@
 {
-  "name": "google-analytics-skills",
-  "version": "0.1.4",
+  "name": "ga4-skills",
+  "version": "0.1.5",
   "description": "10 Google Analytics 4 skills for AI agents: accurate anomaly triage, matched period comparisons, UTM attribution, AI referrals, bot filtering, ecommerce, and experiment impact."
 }
