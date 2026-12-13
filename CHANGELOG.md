@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-13)
+
+- Renamed `template/SKILL.md` to `template/SKILL.template.md` so `npx skills add` lists only real skills.
+
 ## 0.1.0 (2026-12-13)
 
 - Initial release with 10 telemetry-backed Google Analytics 4 skills:

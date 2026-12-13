@@ -1,5 +1,5 @@
 {
   "name": "google-analytics-skills",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "10 telemetry-backed Google Analytics 4 skills for AI agents: anomaly triage, matched period comparisons, UTM/campaign ROI, AI referrals, bot filtering, ecommerce, and experiment impact."
 }
