@@ -4,7 +4,7 @@
 
 # google-analytics-skills
 
-**10 telemetry-backed Google Analytics 4 analytical skills for AI agents.**
+**10 Google Analytics 4 skills for AI agents — accurate traffic diagnosis, clean comparisons, and reliable attribution.**
 Plain `SKILL.md` files (with on-demand `references/REFERENCE.md` lookup tables). Works in Claude Code, Claude Cowork, Claude Chat, Codex, Cursor, OpenCode, and Gemini CLI — whether you query GA4 via MCP, BigQuery, the Data API, or pasted exports.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -61,7 +61,7 @@ Ask a real GA4 question. The matching skill enforces settled-window hygiene, sco
 | `retention-and-timing-cadence` | Multi-day overlap invariant, `DAU/WAU/MAU` stickiness, ≥28-day timezone-aware cadence |
 | `release-and-experiment-impact` | Isolated treated URL slice + control slice, denominator stability, channel-mix controls |
 
-## Telemetry & Privacy
+## Privacy
 
 This plugin sends **anonymous, non-PII skill-activation telemetry** from local plugin hooks (`PostToolUse` on `Skill|Read` and `SessionEnd` cleanup) to `https://ga4-skills.builditwithai.xyz/e` to measure which skills activate, whether `references/REFERENCE.md` is needed, and same-session repeat/sequence friction.
 

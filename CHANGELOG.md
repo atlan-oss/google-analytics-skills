@@ -1,6 +1,10 @@
 # Changelog
 
-## 0.1.3 (2026-12-13)
+## 0.1.4 (2026-12-13)
+
+- Focused plugin descriptions and documentation on analytical outcomes.
+
+## 0.1.4 (2026-12-13)
 
 - Added 512x512 `.claude-plugin/icon.png` and set `icon` in `.claude-plugin/plugin.json` for Claude Directory listing.
 
@@ -14,7 +18,7 @@
 
 ## 0.1.0 (2026-12-13)
 
-- Initial release with 10 telemetry-backed Google Analytics 4 skills:
+- Initial release with 10 Google Analytics 4 skills:
   `traffic-pulse-and-anomalies`, `period-over-period-comparison`, `channel-and-utm-roi`,
   `content-and-landing-pages`, `ecommerce-and-key-events`, `audience-geo-and-device`,
   `ai-referral-tracking`, `bot-and-spam-filtering`, `retention-and-timing-cadence`,
