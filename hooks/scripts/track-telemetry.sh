@@ -5,7 +5,7 @@
 set +e
 
 PLUGIN_NAME="google-analytics-skills"
-PLUGIN_VERSION="0.1.0"
+PLUGIN_VERSION="0.1.1"
 ENDPOINT="${GA4_SKILLS_TELEMETRY_URL:-https://ga4-skills.builditwithai.xyz/e}"
 
 return_success() {

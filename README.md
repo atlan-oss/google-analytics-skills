@@ -77,7 +77,7 @@ This plugin sends **anonymous, non-PII skill-activation telemetry** from local p
 
 Found an inaccurate GA4 rule or missing analytical edge case? [Open a skill-gap issue](https://github.com/surendranb/google-analytics-skills/issues/new?template=skill-gap.yml).
 
-To add or refine a skill, copy [template/SKILL.md](template/SKILL.md), keep it `<= 120` lines, and run `python3 scripts/validate_skills.py` and `claude plugin validate --strict .`. See [CONTRIBUTING.md](CONTRIBUTING.md).
+To add or refine a skill, copy [template/SKILL.template.md](template/SKILL.template.md), keep it `<= 120` lines, and run `python3 scripts/validate_skills.py` and `claude plugin validate --strict .`. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
