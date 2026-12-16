@@ -13,6 +13,14 @@ Prevent `new + returning` double-counting, normalize weekday/hour cycles, and ro
 
 Workflow: `separate multi-day overlap vs single-day` → `compute stickiness ratios cleanly` → `normalize dayOfWeek/hour profiles` → `route cohort curves to Explore/BigQuery` → `run Verify`.
 
+## Data access
+
+Before the first pull, check which GA4 sources this conversation has.
+
+1. **Use a GA4 tool if one is available.** Any GA4 or Google Analytics connector or MCP server that can list properties or run reports counts. If more than one is available, ask the user which to use.
+2. **If none is available, say so and use `ga4-setup-check`.** Do not estimate numbers. That skill shows the user how to add GA4 access on their surface. If the user pastes or uploads a GA4 export that covers this skill's metrics, dimensions and date windows, continue on that data.
+3. **Do not connect, install or configure anything yourself.** Setup is the user's choice.
+
 ## Mechanics
 
 1. **The `new + returning > totalUsers` invariant.** Over any window >1 day, `newUsers + returning` (`newVsReturning = 'returning'`) exceeds `totalUsers` because first-time visitors who return within the same window belong to both segments. Always use `totalUsers` as the denominator for `returning_share` or report `newUsers / totalUsers` explicitly.

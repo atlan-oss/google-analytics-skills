@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.6 (2026-12-16)
+
+- Added a Data access step to every skill: use a GA4 tool already available in the conversation. If none is available, say so, don't estimate numbers, and hand off to `ga4-setup-check`. The skills never connect or configure anything themselves.
+- Added the `ga4-setup-check` skill. It lists available GA4 tools, confirms access with one read-only property listing, and offers the paths that fit the user's surface: a pasted export, a third-party connector from Claude's connector directory, or a GA4 MCP server.
+- Added CONNECTORS.md, which lists the ways to add GA4 access.
+
 ## 0.1.5 (2026-12-13)
 
 - Updated plugin manifest name to `ga4-skills` (`GA4 Skills`).

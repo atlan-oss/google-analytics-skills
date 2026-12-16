@@ -13,6 +13,14 @@ Keep item-scoped metrics out of session totals, honor GA4 Key Events, and respec
 
 Workflow: `confirm event & key-event names` → `separate session vs item scope` → `compute AOV & conversion ratios cleanly` → `route true step funnels to Explore/BigQuery` → `run Verify`.
 
+## Data access
+
+Before the first pull, check which GA4 sources this conversation has.
+
+1. **Use a GA4 tool if one is available.** Any GA4 or Google Analytics connector or MCP server that can list properties or run reports counts. If more than one is available, ask the user which to use.
+2. **If none is available, say so and use `ga4-setup-check`.** Do not estimate numbers. That skill shows the user how to add GA4 access on their surface. If the user pastes or uploads a GA4 export that covers this skill's metrics, dimensions and date windows, continue on that data.
+3. **Do not connect, install or configure anything yourself.** Setup is the user's choice.
+
 ## Mechanics
 
 1. **Discover exact event names first.** Never guess `form_submit`, `sign_up`, `lead`, or `GEE_sent`. Inspect distinct `eventName` and `isKeyEvent` (or `keyEvents > 0` across `eventName`) before filtering.

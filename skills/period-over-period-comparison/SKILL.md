@@ -13,6 +13,14 @@ Equalize calendar length, weekday balance, and processing maturity before comput
 
 Workflow: `anchor end date to settled day` → `match day count & weekday alignment` → `compute absolute + relative + rate deltas` → `run Verify`.
 
+## Data access
+
+Before the first pull, check which GA4 sources this conversation has.
+
+1. **Use a GA4 tool if one is available.** Any GA4 or Google Analytics connector or MCP server that can list properties or run reports counts. If more than one is available, ask the user which to use.
+2. **If none is available, say so and use `ga4-setup-check`.** Do not estimate numbers. That skill shows the user how to add GA4 access on their surface. If the user pastes or uploads a GA4 export that covers this skill's metrics, dimensions and date windows, continue on that data.
+3. **Do not connect, install or configure anything yourself.** Setup is the user's choice.
+
 ## Mechanics
 
 1. **Equal-N rule.** Both periods must contain the exact same number of days (`N`). For 7-day, 14-day, or 28-day spans, step back by multiples of 7 so every weekday appears the same number of times.

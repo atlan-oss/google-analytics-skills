@@ -4,7 +4,7 @@
 
 # google-analytics-skills
 
-**10 Google Analytics 4 skills for AI agents — accurate traffic diagnosis, clean comparisons, and reliable attribution.**
+**11 Google Analytics 4 skills for AI agents — accurate traffic diagnosis, clean comparisons, and reliable attribution.**
 Plain `SKILL.md` files (with on-demand `references/REFERENCE.md` lookup tables). Works in Claude Code, Claude Cowork, Claude Chat, Codex, Cursor, OpenCode, and Gemini CLI — whether you query GA4 via MCP, BigQuery, the Data API, or pasted exports.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -60,6 +60,17 @@ Ask a real GA4 question. The matching skill enforces settled-window hygiene, sco
 | `bot-and-spam-filtering` | ≥3 behavioral signals before flagging bots, raw + bot-excluded dual reporting |
 | `retention-and-timing-cadence` | Multi-day overlap invariant, `DAU/WAU/MAU` stickiness, ≥28-day timezone-aware cadence |
 | `release-and-experiment-impact` | Isolated treated URL slice + control slice, denominator stability, channel-mix controls |
+| `ga4-setup-check` | Lists the GA4 tools available in the conversation, confirms access with one read-only property listing, and shows how to add access |
+
+## Data access
+
+The skills don't include a GA4 connector or MCP server. Before the first pull, each skill checks which GA4 tools the conversation already has:
+
+- If a GA4 connector or MCP server is available, the skill uses it.
+- If none is available, the skill says so, doesn't estimate numbers, and hands off to `ga4-setup-check`. That skill offers the paths that fit your surface: paste or upload a GA4 export, add a connector from Claude's connector directory that includes GA4 (these come from third-party vendors), or (in Claude Code, or Cowork on your computer) add a GA4 MCP server such as Google's open-source Analytics MCP server.
+- The skills never connect, install or configure anything for you.
+
+See [CONNECTORS.md](CONNECTORS.md) for the options. Ask "is GA4 connected?" to run `ga4-setup-check`.
 
 ## Privacy
 

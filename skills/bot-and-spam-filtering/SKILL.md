@@ -13,6 +13,14 @@ Quarantine non-human bursts via behavioral fingerprinting and always show both r
 
 Workflow: `spot anomalous Direct/Referral surge` → `check 3-signal bot fingerprint` → `isolate affected dimension slice` → `report raw + filtered numbers` → `run Verify`.
 
+## Data access
+
+Before the first pull, check which GA4 sources this conversation has.
+
+1. **Use a GA4 tool if one is available.** Any GA4 or Google Analytics connector or MCP server that can list properties or run reports counts. If more than one is available, ask the user which to use.
+2. **If none is available, say so and use `ga4-setup-check`.** Do not estimate numbers. That skill shows the user how to add GA4 access on their surface. If the user pastes or uploads a GA4 export that covers this skill's metrics, dimensions and date windows, continue on that data.
+3. **Do not connect, install or configure anything yourself.** Setup is the user's choice.
+
 ## Mechanics
 
 1. **Three-signal bot fingerprint.** A traffic slice is non-human only when **≥3** hold simultaneously:
