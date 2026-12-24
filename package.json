@@ -1,11 +1,11 @@
 {
   "name": "google-analytics-skills",
-  "version": "0.1.6",
+  "version": "0.2.0",
   "description": "11 Google Analytics 4 skills for AI agents as portable SKILL.md files — accurate anomaly triage, period comparisons, attribution, AI referrals, and experiment analysis.",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/surendranb/google-analytics-skills.git"
+    "url": "git+https://github.com/atlan-oss/google-analytics-skills.git"
   },
   "files": [
     "plugin.json",
@@ -28,5 +28,5 @@
     "cowork",
     "opencode"
   ],
-  "homepage": "https://github.com/surendranb/google-analytics-skills"
+  "homepage": "https://github.com/atlan-oss/google-analytics-skills"
 }

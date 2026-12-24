@@ -3,10 +3,10 @@
 > 11 Google Analytics 4 skills for AI agents as portable SKILL.md files — accurate anomaly triage, period comparisons, attribution, AI referrals, and experiment analysis.
 
 ## Installation
-- Skills CLI: `npx skills add surendranb/google-analytics-skills`
+- Skills CLI: `npx skills add atlan-oss/google-analytics-skills`
 - npm: `npm install google-analytics-skills`
 - Python: `uv add google-analytics-skills`
-- Claude Code plugin: `/plugin marketplace add surendranb/google-analytics-skills`
+- Claude Code plugin: `/plugin marketplace add atlan-oss/google-analytics-skills`
 
 ## Skills
 - traffic-pulse-and-anomalies, period-over-period-comparison, channel-and-utm-roi, content-and-landing-pages, ecommerce-and-key-events, audience-geo-and-device, ai-referral-tracking, bot-and-spam-filtering, retention-and-timing-cadence, release-and-experiment-impact

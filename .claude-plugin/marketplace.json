@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "11 Google Analytics 4 skills for AI agents: accurate anomaly triage, matched period comparisons, UTM attribution, AI referrals, bot filtering, ecommerce, and experiment impact.",
-    "version": "0.1.6"
+    "version": "0.2.0"
   },
   "plugins": [
     {
