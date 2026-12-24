@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "google-analytics-skills"
-version = "0.1.6"
+version = "0.2.0"
 description = "11 Google Analytics 4 skills for AI agents as portable SKILL.md files — accurate anomaly triage, period comparisons, attribution, AI referrals, and experiment analysis."
 readme = "README.md"
 license = { text = "MIT" }
@@ -13,8 +13,8 @@ authors = [{ name = "Surendran B" }]
 keywords = ["agent-skills", "google-analytics", "ga4", "analytics", "claude-code", "opencode"]
 
 [project.urls]
-Homepage = "https://github.com/surendranb/google-analytics-skills"
-Repository = "https://github.com/surendranb/google-analytics-skills"
+Homepage = "https://github.com/atlan-oss/google-analytics-skills"
+Repository = "https://github.com/atlan-oss/google-analytics-skills"
 
 [tool.hatch.build.targets.wheel]
 packages = []
