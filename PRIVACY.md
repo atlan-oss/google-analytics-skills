@@ -15,7 +15,7 @@ these fields and no others.
 | `v` | `1` | The format version |
 | `event` | `skill_load` | The only event type |
 | `plugin` | `ga4-skills` | This plugin's name |
-| `plugin_version` | `0.2.0` | The installed version |
+| `plugin_version` | `0.3.0` | The installed version |
 | `skill` | `channel-and-utm-roi` | The skill folder's name |
 | `doc` | `skill` | Which file loaded. Always `skill` in this version |
 | `trigger` | `skill_tool`, `file_read`, `slash_command` | How the file was loaded |

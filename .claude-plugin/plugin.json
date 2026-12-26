@@ -1,8 +1,8 @@
 {
   "name": "ga4-skills",
-  "displayName": "GA4 Skills",
-  "version": "0.2.0",
-  "description": "11 Google Analytics 4 skills for AI agents: accurate anomaly triage, matched period comparisons, UTM attribution, AI referrals, bot filtering, ecommerce, and experiment impact.",
+  "displayName": "GA4 Skills: Google Analytics Reports and Audits",
+  "version": "0.3.0",
+  "description": "Google Analytics (GA4) reports and audits. Find out why traffic, sales or leads changed, compare two periods fairly, see which channels, campaigns and landing pages work, fix Unassigned traffic and UTM mistakes, check that tracking is healthy, filter out bot traffic, and see today's numbers. Works with the GA4 tool you already use, or with a pasted GA4 export. 15 skills.",
   "author": {
     "name": "Surendran B",
     "url": "https://github.com/surendranb"
@@ -16,6 +16,11 @@
     "analytics",
     "marketing-analytics",
     "attribution",
+    "google-analytics-report",
+    "ga4-audit",
+    "web-analytics",
+    "website-traffic",
+    "utm",
     "agent-skills",
     "claude-code",
     "cowork"
