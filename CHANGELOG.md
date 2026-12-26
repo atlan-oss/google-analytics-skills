@@ -2,7 +2,7 @@
 
 ## 0.3.0 (2026-12-26)
 
-- Added four skills, for 15 in total: `ga4-health-check`, `unassigned-traffic`, `realtime-and-today` and `custom-dimensions`. They are adapted from the skills in [google-analytics-mcp](https://github.com/surendranb/google-analytics-mcp) and work with any GA4 connector or export.
+- Added four skills, for 15 in total: `ga4-health-check`, `unassigned-traffic`, `realtime-and-today` and `custom-dimensions`. They work with any GA4 connector or export.
 - The directory name is now "GA4 Skills: Google Analytics Reports and Audits", and the description and keywords say in plain words what the skills do. The plugin id (`ga4-skills`) is the same.
 - Existing skills and the telemetry hook are unchanged.
 
