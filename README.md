@@ -4,7 +4,7 @@
 
 # google-analytics-skills
 
-**11 Google Analytics 4 skills for AI agents — accurate traffic diagnosis, clean comparisons, and reliable attribution.**
+**15 Google Analytics 4 skills for AI agents — accurate traffic diagnosis, clean comparisons, and reliable attribution.**
 Plain `SKILL.md` files (with on-demand `references/REFERENCE.md` lookup tables). Works in Claude Code, Claude Cowork, Claude Chat, Codex, Cursor, OpenCode, and Gemini CLI — whether you query GA4 via MCP, BigQuery, the Data API, or pasted exports.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -44,6 +44,10 @@ Ask a real GA4 question. The matching skill enforces settled-window hygiene, sco
 | "How much traffic are ChatGPT and Perplexity sending?" | `ai-referral-tracking` | Missing UTM-tagged AI visits outside GA4's default `Referral` bucket |
 | "Exclude bots from our Direct spike and WAU baseline" | `bot-and-spam-filtering` | Mistaking zero-engagement scraper bursts for real marketing growth |
 | "Why do new + returning users exceed total users?" | `retention-and-timing-cadence` | Double-counting multi-day users or fabricating cohort survival curves |
+| "Can I trust my GA4 data?" | `ga4-health-check` | Calling a property healthy because its totals look normal |
+| "Why is so much of my traffic Unassigned?" | `unassigned-traffic` | Retagging links when the sessions have no source at all |
+| "How many visitors do I have today?" | `realtime-and-today` | Comparing a part-day with a full yesterday |
+| "Can I report on my own custom fields?" | `custom-dimensions` | Guessing a field name, or hiding a large `(not set)` share |
 | "Did turning off live chat lift conversions?" | `release-and-experiment-impact` | Calling a channel-mix shift a UI test win without a control slice |
 
 ## The skills
@@ -60,6 +64,10 @@ Ask a real GA4 question. The matching skill enforces settled-window hygiene, sco
 | `bot-and-spam-filtering` | ≥3 behavioral signals before flagging bots, raw + bot-excluded dual reporting |
 | `retention-and-timing-cadence` | Multi-day overlap invariant, `DAU/WAU/MAU` stickiness, ≥28-day timezone-aware cadence |
 | `release-and-experiment-impact` | Isolated treated URL slice + control slice, denominator stability, channel-mix controls |
+| `ga4-health-check` | Ten read-only checks with a result each, faults sized, dated and ranked by damage |
+| `unassigned-traffic` | Sessions with no source split from sessions with a non-standard medium, one fix per cause |
+| `realtime-and-today` | Realtime vs today vs yesterday, timezone and hours covered, same-hours and same-weekday comparison |
+| `custom-dimensions` | Registered field lookup, scope and prefix, `(not set)` share, no backdating |
 | `ga4-setup-check` | Lists the GA4 tools available in the conversation, confirms access with one read-only property listing, and shows how to add access |
 
 ## Data access

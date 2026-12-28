@@ -4,7 +4,7 @@ Repo map and contracts for agents working in this repository.
 
 ## What this is
 
-11 Google Analytics 4 analytical skills as `SKILL.md` files (with optional on-demand `references/REFERENCE.md`), packaged as a portable plugin with an anonymous `bash` telemetry hook.
+15 Google Analytics 4 analytical skills as `SKILL.md` files (with optional on-demand `references/REFERENCE.md`), packaged as a portable plugin with an anonymous `bash` telemetry hook.
 
 ## Layout
 
