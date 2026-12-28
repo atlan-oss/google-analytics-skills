@@ -30,12 +30,18 @@ Before the first pull, check which GA4 sources this conversation has.
    - *Product merchandising*: `itemName`, `itemCategory` with `itemsViewed`, `itemsAddedToCart`, `itemsCheckedOut`, `itemsPurchased`, `itemRevenue`. Never join `itemName` with session-level `sessions` expecting funnel rates.
 4. **Aggregate funnel honesty.** Via the standard GA4 Data API, `itemsViewed → itemsAddedToCart → itemsPurchased` (or event counts `view_item → add_to_cart → begin_checkout → purchase`) shows *aggregate ratio*, not strict sequential session drop-off. State this caveat and point to **GA4 Explore → Funnel Exploration** or **BigQuery** for exact ordered step conversion.
 
+## Saved work
+
+- **Before pulling data:** if the project folder has `.ga4-skills/`, use the `saved-work` skill to reuse its settings and compare with the last report.
+- **After an answer with numbers from the user's data:** make this the last line, once in a conversation. Ask it too when the data has gaps or you list next steps: "Want me to keep this report and its settings in your project for next time?" Save only on a yes, with `saved-work`. Skip the question where files do not last.
+
 ## Verify
 
 - Filtered `eventName` values were verified against actual property events (not assumed)
 - Multiple key events are broken down by `eventName` rather than blindly summed
 - `itemRevenue` / `itemsPurchased` are not mislabeled as total order `transactions` or `purchaseRevenue`
 - Any step-by-step funnel ratio states whether it is aggregate event ratios vs ordered Explore/BigQuery funnel
+- The last line is the question about keeping the report, unless it was already asked or files do not last
 
 ## Do not
 

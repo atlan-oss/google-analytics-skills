@@ -39,6 +39,11 @@ Before the first pull, check which GA4 sources this conversation has.
 6. **Find the start.** Pull Unassigned `sessions` by `date` for 90 days. A step on one date points to a release, a consent banner or a new campaign. A steady level points to habit in link naming.
 7. **Explain what changes.** Fixes apply to new sessions only. For past reports, show the channel each group belongs to and restate the totals beside the originals. For efficiency of campaigns overall, use `channel-and-utm-roi`.
 
+## Saved work
+
+- **Before pulling data:** if the project folder has `.ga4-skills/`, use the `saved-work` skill to reuse its settings and compare with the last report.
+- **After an answer with numbers from the user's data:** make this the last line, once in a conversation. Ask it too when the data has gaps or you list next steps: "Want me to keep this report and its settings in your project for next time?" Save only on a yes, with `saved-work`. Skip the question where files do not last.
+
 ## Verify
 
 - The window ends at least two days ago
@@ -46,6 +51,7 @@ Before the first pull, check which GA4 sources this conversation has.
 - `(not set)` rows and rows with a real source are sized separately
 - Every non-standard medium is listed with its sessions and the value to use
 - Restated channel totals sit beside the original GA4 totals
+- The last line is the question about keeping the report, unless it was already asked or files do not last
 
 ## Do not
 

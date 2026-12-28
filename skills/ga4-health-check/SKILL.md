@@ -45,6 +45,11 @@ Before the first pull, check which GA4 sources this conversation has.
 6. **Rank by damage.** Put wrong revenue or lead counts first, then wrong channel credit, then tidiness.
 7. **Name what the data cannot show.** Tag firing order, consent settings, data retention and attribution settings are not in report data. List them for the user to check in GA4 Admin or the tag manager.
 
+## Saved work
+
+- **Before pulling data:** if the project folder has `.ga4-skills/`, use the `saved-work` skill to reuse its settings and compare with the last report.
+- **After an answer with numbers from the user's data:** make this the last line, once in a conversation. Ask it too when the data has gaps or you list next steps: "Want me to keep this report and its settings in your project for next time?" Save only on a yes, with `saved-work`. Skip the question where files do not last.
+
 ## Verify
 
 - All ten checks have a result, and each "cannot tell" says what is missing
@@ -52,6 +57,7 @@ Before the first pull, check which GA4 sources this conversation has.
 - Each threshold used is stated
 - Personal data found in a URL or event is reported by page and field, never repeated
 - No tag, filter, key event or setting was changed
+- The last line is the question about keeping the report, unless it was already asked or files do not last
 
 ## Do not
 

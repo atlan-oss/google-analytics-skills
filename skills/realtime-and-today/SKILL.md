@@ -39,6 +39,11 @@ Before the first pull, check which GA4 sources this conversation has.
 7. **Check a launch.** Look for the page (`unifiedScreenName`) or the event (`eventName`) in realtime. This confirms that tracking works and people are arriving. Judge results later with `release-and-experiment-impact`.
 8. **Hand over real drops.** If yesterday is well below its weekday average on complete data, use `traffic-pulse-and-anomalies`.
 
+## Saved work
+
+- **Before pulling data:** if the project folder has `.ga4-skills/`, use the `saved-work` skill to reuse its settings and compare with the last report.
+- **After an answer with numbers from the user's data:** make this the last line, once in a conversation. Ask it too when the data has gaps or you list next steps: "Want me to keep this report and its settings in your project for next time?" Save only on a yes, with `saved-work`. Skip the question where files do not last.
+
 ## Verify
 
 - The answer says whether it is realtime, today so far, or a full day
@@ -46,6 +51,7 @@ Before the first pull, check which GA4 sources this conversation has.
 - No part-day is compared with a full day
 - Yesterday is compared with the same weekday, and marked as able to change
 - Realtime users are not added to, or subtracted from, the day's total
+- The last line is the question about keeping the report, unless it was already asked or files do not last
 
 ## Do not
 

@@ -29,12 +29,18 @@ Before the first pull, check which GA4 sources this conversation has.
 4. **Dual-delta reporting.** State both absolute delta (`+420 sessions`) and relative delta (`+8.4%`), plus baseline denominator size. A `+200%` jump from 2 to 6 conversions is noise, not a trend.
 5. **Dual-range single pull.** Where GA4 Data API / MCP supports two `dateRanges` in one request, prefer one paired query over two separate pulls to guarantee identical filters and property state.
 
+## Saved work
+
+- **Before pulling data:** if the project folder has `.ga4-skills/`, use the `saved-work` skill to reuse its settings and compare with the last report.
+- **After an answer with numbers from the user's data:** make this the last line, once in a conversation. Ask it too when the data has gaps or you list next steps: "Want me to keep this report and its settings in your project for next time?" Save only on a yes, with `saved-work`. Skip the question where files do not last.
+
 ## Verify
 
 - Current and prior windows have identical day counts (or explicitly normalize to daily rates / MTD-matched day index)
 - Both windows start and end on complete, non-partial days
 - Rates (`engagementRate`, conversion rate, AOV) are recomputed from period sums, not averaged from daily percentages
 - Both absolute delta and percentage change are stated for every headline KPI
+- The last line is the question about keeping the report, unless it was already asked or files do not last
 
 ## Do not
 
