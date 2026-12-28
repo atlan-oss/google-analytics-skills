@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 (2026-12-28)
+
+- The agent can now keep a report for next time. After a complete report it asks once. On a yes, it saves the report and its settings in a `.ga4-skills` folder in your project, and the next report uses the same settings and says so.
+- Added the `saved-work` skill, for 16 in total.
+- Usage events now also show when the page on keeping or reusing a report was opened, never what was saved. PRIVACY.md says so.
+
 ## 0.3.0 (2026-12-26)
 
 - Added four skills, for 15 in total: `ga4-health-check`, `unassigned-traffic`, `realtime-and-today` and `custom-dimensions`. They work with any GA4 connector or export.

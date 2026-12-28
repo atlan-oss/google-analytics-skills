@@ -1,5 +1,5 @@
 {
   "name": "ga4-skills",
-  "version": "0.3.0",
-  "description": "Google Analytics (GA4) reports and audits. Find out why traffic, sales or leads changed, compare two periods fairly, see which channels, campaigns and landing pages work, fix Unassigned traffic and UTM mistakes, check that tracking is healthy, filter out bot traffic, and see today's numbers. Works with the GA4 tool you already use, or with a pasted GA4 export. 15 skills."
+  "version": "0.4.0",
+  "description": "Google Analytics (GA4) reports and audits. Find out why traffic, sales or leads changed, compare two periods fairly, see which channels, campaigns and landing pages work, fix Unassigned traffic and UTM mistakes, check that tracking is healthy, filter out bot traffic, and see today's numbers. Works with the GA4 tool you already use, or with a pasted GA4 export. 16 skills."
 }

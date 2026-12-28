@@ -33,12 +33,18 @@ Before the first pull, check which GA4 sources this conversation has.
 3. **Dual reporting rule.** Output two rows for headline KPIs (`Sessions`, `WAU`, `Engagement Rate`, `Key Event Rate`): **Raw GA4** and **Bot-Excluded Estimate** (explicitly naming the excluded slice, e.g., `Direct + city = Ashburn + engagement < 5%`).
 4. **Fix at the source.** Note that GA4 automatically filters known IAB bots/spiders, so surviving spikes indicate custom headless scrapers, synthetic monitors, or unexcluded internal QA.
 
+## Saved work
+
+- **Before pulling data:** if the project folder has `.ga4-skills/`, use the `saved-work` skill to reuse its settings and compare with the last report.
+- **After an answer with numbers from the user's data:** make this the last line, once in a conversation. Ask it too when the data has gaps or you list next steps: "Want me to keep this report and its settings in your project for next time?" Save only on a yes, with `saved-work`. Skip the question where files do not last.
+
 ## Verify
 
 - At least 3 behavioral signals are cited before classifying traffic as bots
 - Excluded dimension/filter slice is explicitly stated
 - Both raw GA4 totals and bot-excluded totals are presented side by side
 - Non-bot channels (`Organic Search`, `Paid Search`) are checked to confirm core demand is intact
+- The last line is the question about keeping the report, unless it was already asked or files do not last
 
 ## Do not
 

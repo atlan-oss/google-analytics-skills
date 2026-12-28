@@ -31,12 +31,18 @@ Before the first pull, check which GA4 sources this conversation has.
 3. **Zero-row campaign filter guard.** Campaign filters fail silently (0 rows) on case sensitivity, trailing whitespace, or auto-tagged `Google Ads` campaign names vs `utm_campaign`. Verify exact `sessionCampaignName` values unfiltered before filtering.
 4. **Ad-platform reconciliation rules.** When comparing GA4 vs Meta Ads or Google Ads, explicitly account for: (a) GA4 data-driven / last-click attribution vs Meta 7-day click / 1-day view, (b) conversion timestamp (click time in ads vs event time in GA4), and (c) Safari ITP / cookie consent loss.
 
+## Saved work
+
+- **Before pulling data:** if the project folder has `.ga4-skills/`, use the `saved-work` skill to reuse its settings and compare with the last report.
+- **After an answer with numbers from the user's data:** make this the last line, once in a conversation. Ask it too when the data has gaps or you list next steps: "Want me to keep this report and its settings in your project for next time?" Save only on a yes, with `saved-work`. Skip the question where files do not last.
+
 ## Verify
 
 - All acquisition dimensions share a single scope (`session*` or `firstUser*`)
 - `Unassigned` / `(not set)` share of sessions and `keyEvents` is reported
 - Campaign ranking includes quality/outcome (`engagedSessions`, `keyEvents`, `purchaseRevenue`), not clicks/sessions alone
 - Any GA4 vs Meta/Google Ads comparison names attribution-window and consent-loss gaps
+- The last line is the question about keeping the report, unless it was already asked or files do not last
 
 ## Do not
 
