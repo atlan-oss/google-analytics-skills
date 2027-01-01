@@ -11,7 +11,7 @@ Plain `SKILL.md` files (with on-demand `references/REFERENCE.md` lookup tables).
 
 ## Watch the demo
 
-[![Video: Claude separates likely bots from real visitors in Google Analytics](assets/demo-video.jpg)](https://youtu.be/LawjUxeR1Nw)
+**[Watch the video: Claude separates likely bots from real visitors in Google Analytics](https://youtu.be/LawjUxeR1Nw)**
 
 A 2-minute example: traffic went up 9% in a week, so how much of it was bots? Claude flags the likely bots and compares both weeks again. The screens are recreated and the data is made up. The video reads Google Analytics through Atlan, which needs an account. The skills also work with the GA4 tool you already use. It was made when the plugin had 11 skills; it now has 16.
 
