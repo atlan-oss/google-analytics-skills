@@ -1,18 +1,18 @@
 {
   "name": "ga4-skills",
   "owner": {
-    "name": "Surendran B",
-    "url": "https://github.com/surendranb"
+    "name": "Atlan",
+    "url": "https://atlan.com"
   },
   "metadata": {
-    "description": "Google Analytics (GA4) reports and audits. Find out why traffic, sales or leads changed, compare two periods fairly, see which channels, campaigns and landing pages work, fix Unassigned traffic and UTM mistakes, check that tracking is healthy, filter out bot traffic, and see today's numbers. Works with the GA4 tool you already use, or with a pasted GA4 export. 16 skills.",
-    "version": "0.5.0"
+    "description": "Google Analytics (GA4) reports and audits. Find out why traffic, sales or leads changed, compare two periods fairly, see which channels, campaigns and landing pages work, fix Unassigned traffic and UTM mistakes, check that tracking is healthy, filter out bot traffic, and see today's numbers. Works with the GA4 tool you already use, or with a pasted GA4 export. No new account needed. 16 skills.",
+    "version": "0.5.1"
   },
   "plugins": [
     {
       "name": "ga4-skills",
       "source": "./",
-      "description": "Google Analytics (GA4) reports and audits. Find out why traffic, sales or leads changed, compare two periods fairly, see which channels, campaigns and landing pages work, fix Unassigned traffic and UTM mistakes, check that tracking is healthy, filter out bot traffic, and see today's numbers. Works with the GA4 tool you already use, or with a pasted GA4 export. 16 skills.",
+      "description": "Google Analytics (GA4) reports and audits. Find out why traffic, sales or leads changed, compare two periods fairly, see which channels, campaigns and landing pages work, fix Unassigned traffic and UTM mistakes, check that tracking is healthy, filter out bot traffic, and see today's numbers. Works with the GA4 tool you already use, or with a pasted GA4 export. No new account needed. 16 skills.",
       "strict": false
     }
   ]
