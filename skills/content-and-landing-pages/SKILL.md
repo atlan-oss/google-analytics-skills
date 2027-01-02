@@ -30,18 +30,12 @@ Before the first pull, check which GA4 sources this conversation has.
 3. **Volume × Quality quadrant.** Classify landing pages into: (a) *Stars* (high `sessions`, above-median `engagementRate` & `keyEvents/session`), (b) *Leaky Giants* (top-20% `sessions`, bottom-quartile `engagementRate` or 0 `keyEvents`), (c) *Hidden Gems* (low `sessions`, top-quartile `keyEvents/session`).
 4. **Content decay & 404 check.** For declining pages, pull 28d vs prior 28d (or 90d weekly) filtered by `sessionDefaultChannelGroup = 'Organic Search'`. For 404s, filter `pageTitle` containing `"Not Found"` / `"404"` and cross-check `pageReferrer` + `landingPage`.
 
-## Saved work
-
-- **Before pulling data:** if the project folder has `.ga4-skills/`, use the `saved-work` skill to reuse its settings and compare with the last report.
-- **After an answer with numbers from the user's data:** make this the last line, once in a conversation. Ask it too when the data has gaps or you list next steps: "Want me to keep this report and its settings in your project for next time?" Save only on a yes, with `saved-work`. Skip the question where files do not last.
-
 ## Verify
 
 - Entry analysis uses `landingPage`/`landingPagePlusQueryString`; reading analysis uses `pagePath`
 - Query-parameter URL splits (`?fbclid`, `?utm_*`) are collapsed or explicitly noted
 - Every top-page table includes at least one quality or outcome metric (`engagementRate`, `averageSessionDuration`, or `keyEvents`)
 - Recommendations distinguish Leaky Giants (fix page/CTA) from Hidden Gems (promote/link internally)
-- The last line is the question about keeping the report, unless it was already asked or files do not last
 
 ## Do not
 

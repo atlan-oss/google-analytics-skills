@@ -28,18 +28,12 @@ Before the first pull, check which GA4 sources this conversation has.
 3. **Denominator & tag-health check.** Verify that `sessions`, `page_view`, and baseline `scroll` / `user_engagement` events on the treated slice did not jump or crash simultaneously at `T0` due to a broken tag, consent banner, or bot burst.
 4. **Control for channel mix.** Slice pre/post deltas by `sessionDefaultChannelGroup`. A `+15%` conversion rate lift after pausing a low-intent `Paid Social` campaign is channel-mix shift, not page improvement.
 
-## Saved work
-
-- **Before pulling data:** if the project folder has `.ga4-skills/`, use the `saved-work` skill to reuse its settings and compare with the last report.
-- **After an answer with numbers from the user's data:** make this the last line, once in a conversation. Ask it too when the data has gaps or you list next steps: "Want me to keep this report and its settings in your project for next time?" Save only on a yes, with `saved-work`. Skip the question where files do not last.
-
 ## Verify
 
 - Pre and post windows are equal-N, weekday-matched, and exclude `T0` deploy day and incomplete today
 - Treated URL/event slice is compared alongside an untreated control slice or channel breakdown
 - Denominator stability (`sessions` / tag continuity) is verified before attributing KPI changes to the release
 - Sample sizes (`sessions` and `keyEvents`) are reported alongside percentage deltas
-- The last line is the question about keeping the report, unless it was already asked or files do not last
 
 ## Do not
 

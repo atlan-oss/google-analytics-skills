@@ -29,18 +29,12 @@ Before the first pull, check which GA4 sources this conversation has.
 3. **Always pair with `Organic Search` benchmark.** Report AI referrals as (a) absolute `sessions`, (b) `% of total sessions` and `% of organic+AI discovery`, and (c) `engagementRate` + `sessionKeyEventRate` side by side with `Organic Search`.
 4. **Expose the dark-AI caveat.** Native mobile apps (ChatGPT iOS/Android, Claude mobile, Gemini app) and Perplexity desktop frequently strip `Referer` headers and land in `Direct`. State clearly that GA4 captures *browser-referred* AI sessions only.
 
-## Saved work
-
-- **Before pulling data:** if the project folder has `.ga4-skills/`, use the `saved-work` skill to reuse its settings and compare with the last report.
-- **After an answer with numbers from the user's data:** make this the last line, once in a conversation. Ask it too when the data has gaps or you list next steps: "Want me to keep this report and its settings in your project for next time?" Save only on a yes, with `saved-work`. Skip the question where files do not last.
-
 ## Verify
 
 - AI traffic is filtered on `sessionSource` across all major assistant domains, not just `chatgpt.com`
 - Subdomains/aliases for the same assistant are merged in summary totals
 - AI engagement and key-event rates are compared against `Organic Search`
 - Stripped mobile-app referrer leakage into `Direct` is explicitly noted
-- The last line is the question about keeping the report, unless it was already asked or files do not last
 
 ## Do not
 

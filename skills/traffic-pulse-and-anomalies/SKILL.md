@@ -32,18 +32,12 @@ Before the first pull, check which GA4 sources this conversation has.
    - *Vertical simultaneous drop across all channels on one date* → tag/consent-mode breakage, not market demand.
    - *Multi-week gradual slope in one channel* → SEO decay, campaign fatigue, or seasonal drift.
 
-## Saved work
-
-- **Before pulling data:** if the project folder has `.ga4-skills/`, use the `saved-work` skill to reuse its settings and compare with the last report.
-- **After an answer with numbers from the user's data:** make this the last line, once in a conversation. Ask it too when the data has gaps or you list next steps: "Want me to keep this report and its settings in your project for next time?" Save only on a yes, with `saved-work`. Skip the question where files do not last.
-
 ## Verify
 
 - Report states exact settled date windows for both current and prior periods
 - Report pairs volume deltas with `engagementRate` and `keyEvents`
 - Single-channel driver or cross-channel tracking signature is identified with share of total delta
 - Weekday mismatch and partial-day lag are absent from calculations
-- The last line is the question about keeping the report, unless it was already asked or files do not last
 
 ## Do not
 
