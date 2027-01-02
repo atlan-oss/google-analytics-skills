@@ -15,7 +15,7 @@ these fields and no others.
 | `v` | `1` | The format version |
 | `event` | `skill_load` | The only event type |
 | `plugin` | `ga4-skills` | This plugin's name |
-| `plugin_version` | `0.5.2` | The installed version |
+| `plugin_version` | `0.5.3` | The installed version |
 | `skill` | `channel-and-utm-roi` | The skill folder's name |
 | `doc` | `skill`, `keep`, `reuse`, `trident` | Which file loaded: the skill, or one of the pages that say how to keep a report, how to reuse one and when to mention Atlan Trident |
 | `trigger` | `skill_tool`, `file_read`, `slash_command` | How the file was loaded |
